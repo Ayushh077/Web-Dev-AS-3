@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Ayush</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm</h1>
+      <h1 class="role">Full Stack Developer</h1>
+      <p>I build responsive websites and love clean code.</p>
+    </div>
+    <div class="hero-img">
+      <img src="pic.jpg" alt="Profile Picture">
+    </div>
+  </section>
+
+  <!-- About section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a student developer exploring HTML, CSS, and Python.
+      I enjoy building responsive websites and small projects that solve real problems.
+      Debugging and learning new design techniques keep me motivated every day.
+      My goal is to grow into a confident full-stack developer.
+    </p>
+  </section>
+
+  <!-- Skills section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><i class="fab fa-html5"></i> HTML</div>
+      <div class="card"><i class="fab fa-css3-alt"></i> CSS</div>
+      <div class="card"><i class="fab fa-js"></i> JavaScript</div>
+      <div class="card"><i class="fab fa-python"></i> Python</div>
+      <div class="card"><i class="fab fa-git-alt"></i> Git</div>
+    </div>
+  </section>
+
+  <!-- Projects section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Calorie Tracker</h3>
+        <p>A CLI app to help students track their daily calorie intake.</p>
+        <div class="project-tags">
+          <span>Python</span>
+          <span>CLI</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Peer Learning Hub</h3>
+        <p>A simple website to connect students for collaborative learning.</p>
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>Web</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form" action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Back to top button -->
+  <button id="backToTop">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script>
+    // simple back to top button
+    const backBtn = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function () {
+      if (document.documentElement.scrollTop > 200) {
+        backBtn.style.display = "block";
+      } else {
+        backBtn.style.display = "none";
+      }
+    });
+
+    backBtn.addEventListener("click", function () {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+
+</body>
+</html>
