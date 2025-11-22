@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -6,7 +7,7 @@
 
 body {
   font-family: "Inter", sans-serif;
-  background: #f9f9f9;
+  background-color: #f9f9f9;
   color: #333;
 }
 
@@ -16,18 +17,23 @@ h2 {
 }
 
 header {
-  background: #222;
-  color: white;
-  padding: 12px 24px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 12px 24px;
+  background-color: #222;
+  color: #fff;
+}
+
+.logo {
+  font-weight: bold;
 }
 
 nav a {
-  color: white;
+  color: #fff;
   margin-left: 12px;
   text-decoration: none;
+  font-size: 14px;
 }
 
 nav a:hover {
@@ -41,8 +47,13 @@ section {
 .hero {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 250px;
 }
 
 .role {
@@ -50,11 +61,16 @@ section {
 }
 
 @keyframes colorChange {
-  0% { color: #00bcd4; }
-  25% { color: #ff4081; }
-  50% { color: #4caf50; }
-  75% { color: #ff9800; }
+  0%   { color: #00bcd4; }
+  25%  { color: #ff4081; }
+  50%  { color: #4caf50; }
+  75%  { color: #ff9800; }
   100% { color: #00bcd4; }
+}
+
+.hero-img {
+  flex: 1;
+  text-align: center;
 }
 
 .hero-img img {
@@ -65,48 +81,61 @@ section {
   border: 3px solid #00bcd4;
 }
 
+#about {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
 #about p {
-  background: white;
+  background-color: white;
   padding: 16px;
   border-radius: 8px;
   line-height: 1.7;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-  max-width: 800px;
-  margin: auto;
+  font-size: 15px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
 }
 
 .grid {
   display: grid;
-  gap: 16px;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
 }
 
 #skills .card {
-  background: #e0f7fa;
-  padding: 18px;
-  border: 2px solid #00bcd4;
   text-align: center;
   font-weight: bold;
+  padding: 18px;
+  border: 2px solid #00bcd4;
+  background-color: #e0f7fa;
   transition: 0.3s;
 }
 
 #skills .card:hover {
   transform: scale(1.05);
-  box-shadow: 0 6px 15px rgba(0,188,212,0.4);
+  box-shadow: 0px 6px 15px rgba(0,188,212,0.4);
+}
+
+#skills .card i {
+  font-size: 24px;
+  display: block;
+  margin-bottom: 6px;
 }
 
 #projects {
-  background: #f0f9ff;
+  background-color: #f0f9ff;
   border-top: 2px solid #00bcd4;
   border-bottom: 2px solid #00bcd4;
 }
 
 #projects .card {
-  background: white;
+  background-color: white;
   padding: 20px;
   border-radius: 10px;
   border: 1px solid #ddd;
   transition: 0.3s;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
 }
 
 #projects .card:hover {
@@ -114,49 +143,105 @@ section {
   box-shadow: 0 10px 25px rgba(0,188,212,0.35);
 }
 
+#projects .card h3 {
+  color: #00bcd4;
+  margin-bottom: 6px;
+}
+
+#projects .card p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 4px;
+  margin-bottom: 14px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
 .project-tags span {
-  background: #00bcd4;
+  background-color: #00bcd4;
   color: white;
   padding: 4px 8px;
   border-radius: 12px;
+  font-size: 11px;
+}
+
+#contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .contact-form {
-  max-width: 500px;
   background: white;
+  width: 100%;
+  max-width: 500px;
   padding: 24px;
-  margin: auto;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
   gap: 12px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
 }
 
 .contact-form input,
 .contact-form textarea {
+  width: 100%;
   padding: 12px;
-  border: 1px solid #ccc;
   border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
 }
 
-button {
-  background: #00bcd4;
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-form button {
+  background-color: #00bcd4;
   color: white;
   padding: 12px;
   border: none;
   border-radius: 6px;
   cursor: pointer;
+  font-size: 15px;
+}
+
+.contact-form button:hover {
+  background-color: #009bb0;
 }
 
 #backToTop {
   position: fixed;
   bottom: 20px;
   right: 20px;
-  padding: 10px;
-  border: none;
   background: #00bcd4;
   color: white;
+  border: none;
+  padding: 10px 12px;
   border-radius: 50%;
   cursor: pointer;
+  font-size: 18px;
   display: none;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img {
+    margin-top: 16px;
+    text-align: center;
+  }
+
+  .hero-img img {
+    display: block;
+    margin: 0 auto;
+  }
 }
