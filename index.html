@@ -11,7 +11,6 @@
 </head>
 <body>
 
-  <!-- Header -->
   <header>
     <div class="logo">Ayush</div>
     <nav>
@@ -22,7 +21,6 @@
     </nav>
   </header>
 
-  <!-- Hero section -->
   <section class="hero">
     <div class="hero-text">
       <h1>Hello, I'm</h1>
@@ -34,18 +32,16 @@
     </div>
   </section>
 
-  <!-- About section -->
   <section id="about">
     <h2>About Me</h2>
     <p>
-      I’m a student developer exploring HTML, CSS, and Python.
+      I’m a student exploring HTML, CSS, and Python.
       I enjoy building responsive websites and small projects that solve real problems.
       Debugging and learning new design techniques keep me motivated every day.
       My goal is to grow into a confident full-stack developer.
     </p>
   </section>
 
-  <!-- Skills section -->
   <section id="skills">
     <h2>Skills</h2>
     <div class="grid">
@@ -57,7 +53,6 @@
     </div>
   </section>
 
-  <!-- Projects section -->
   <section id="projects">
     <h2>Projects</h2>
     <div class="grid">
@@ -82,24 +77,21 @@
     </div>
   </section>
 
-  <!-- Contact section -->
   <section id="contact">
     <h2>Contact Me</h2>
-    <form class="contact-form" action="#" method="post">
-      <input type="text" name="name" placeholder="Your Name" required>
-      <input type="email" name="email" placeholder="Your Email" required>
-      <textarea name="message" placeholder="Your Message" required></textarea>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
       <button type="submit">Send</button>
     </form>
   </section>
 
-  <!-- Back to top button -->
   <button id="backToTop">
     <i class="fa-solid fa-arrow-up"></i>
   </button>
 
   <script>
-    // simple back to top button
     const backBtn = document.getElementById("backToTop");
 
     window.addEventListener("scroll", function () {
